@@ -1,21 +1,25 @@
 # Misanthropic Licenses
 
-**Same foundations. Different permissions.**
+*They pulled up the ladder. We're pulling the foundation.*
 
-These four **custom drafts** share the same exclusions. They differ in what maintainers and distributors must do. All four are source-available. They exclude people by identity, so they are **not open source** under [Open Source Definition §5](https://opensource.org/osd). None is the standard license it draws on. None changes an existing project's terms.
+Four alternative software licenses designed to give developers a practical way to withhold their work from Anthropic and Claude.
+
+**#DeBaseClaude**
 
 ## Compare the four drafts
 
-**Draft version 0.2** applies to all four. The source licenses keep their own version numbers.
+Each repository shows the original license, the proposed wording, exactly what changed and how to use the draft.
 
-| Custom draft | What to consider |
-| --- | --- |
-| [Misanthropic MIT](https://github.com/misanthropic-licenses/misanthropic-mit)<br>Based on MIT | Broad reuse and sublicensing. Keep notices in copies or substantial portions. No express patent grant. |
-| [Misanthropic BSD 3-Clause](https://github.com/misanthropic-licenses/misanthropic-bsd-3-clause)<br>Based on BSD 3-Clause | Separate source and binary notices. Promotion using holder or contributor names needs specific prior written permission. No express patent grant. |
-| [Misanthropic A2](https://github.com/misanthropic-licenses/misanthropic-a2)<br>Based on Apache 2.0 | A defined contributor patent grant, patent litigation trigger, change notices and attribution duties. |
-| [Misanthropic MPL 2.0](https://github.com/misanthropic-licenses/misanthropic-mpl-2.0)<br>Based on MPL 2.0 | Share covered files and changes in source form on distribution. Separate files can keep their own terms. No switch to secondary or later licenses. |
+- **[Misanthropic MIT](https://github.com/misanthropic-licenses/misanthropic-mit)** — Based on MIT. Allows broad reuse and sublicensing. Keep notices in copies or substantial portions. No express patent grant.
+- **[Misanthropic BSD 3-Clause](https://github.com/misanthropic-licenses/misanthropic-bsd-3-clause)** — Based on BSD 3-Clause. Different notice rules apply to source and binary copies. Using a holder’s or contributor’s name for promotion requires prior written permission. No express patent grant.
+- **[Misanthropic A2](https://github.com/misanthropic-licenses/misanthropic-a2)** — Based on Apache 2.0. Includes a contributor patent grant, a patent litigation clause, change notices and attribution duties.
+- **[Misanthropic MPL 2.0](https://github.com/misanthropic-licenses/misanthropic-mpl-2.0)** — Based on MPL 2.0. Share covered files and changes in source form when you distribute them. Separate files can keep their own terms. No switch to secondary or later licenses.
 
-Each repository includes the example, the original for comparison, an exact diff and adoption notes. Check rights to reuse the form as well as the software, especially for Misanthropic MIT and Misanthropic BSD 3-Clause. Offering the same material under an unrestricted license too can leave that route available.
+## What these licenses are and aren’t
+
+All four are **custom drafts, version 0.2**. They are source-available, **not open source**: they exclude specific people and organizations, contrary to [Open Source Definition §5](https://opensource.org/osd). The names and versions of the original licenses are for comparison. None of these drafts changes an existing project’s terms.
+
+Check your rights to reuse the license text as well as the software, especially for Misanthropic MIT and Misanthropic BSD 3-Clause. If you also offer the same material under an unrestricted license, others can still use that option.
 
 ## Where the line falls
 
